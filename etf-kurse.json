@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T04:03:35.922552Z",
+  "updatedAt": "2026-12-09T20:13:03.958875Z",
   "quotes": {
     "IE00B6R52259": {
       "isin": "IE00B6R52259",
       "symbol": "IUSQ.DE",
       "currency": "EUR",
-      "price": 106.4,
-      "marketTime": "2026-12-08T16:36:02Z",
+      "price": 107.1,
+      "marketTime": "2026-12-09T16:36:12Z",
       "source": "Yahoo Finance chart endpoint"
     },
     "IE00BF4RFH31": {
       "isin": "IE00BF4RFH31",
       "symbol": "IUSN.DE",
       "currency": "EUR",
-      "price": 9.151,
-      "marketTime": "2026-12-08T16:35:50Z",
+      "price": 9.238,
+      "marketTime": "2026-12-09T16:35:52Z",
       "source": "Yahoo Finance chart endpoint"
     }
   }
